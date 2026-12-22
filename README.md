@@ -1,101 +1,120 @@
-### Hi there, I'm [Ismail khan](https://352ismail.github.io) 👋
+<div align="center">
 
-I completed my Bachelor in Computer science from [Swat University](https://uswat.edu.pk/), Pakistan. Apart from that, I build scalable web applications, APIs, and enterprise solutions using C#, .NET Core, and Python to solve real-world business problems.
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=30&duration=2800&pause=900&color=FF3B47&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Ismail+Khan+%F0%9F%91%8B;AI+Engineer+%26+Team+Lead;I+build+multi-agent+AI+systems;Production+RAG+%C2%B7+MCP+%C2%B7+Evals;Scalable+.NET+%26+Python+backends" alt="Typing intro" />
 
-**My Research Interest**:
-- Software Architecture & Design Patterns
-- Cloud-Native Application Development
-- API Design & Microservices
-- DevOps & Continuous Integration/Deployment
-- Full-Stack Development
-- Database Optimization & Performance
-- Cross-Platform Development
-- Automated Testing & Code Quality
-- Scalable System Design
+**AI Engineer · Backend Engineer · Team Lead @ Trail Five Technologies** — Islamabad, Pakistan
 
- **I am open to**:
+[![Portfolio](https://img.shields.io/badge/Portfolio-ismailkhandev.vercel.app-ff3b47?style=for-the-badge&logo=vercel&logoColor=white)](https://ismailkhandev.vercel.app)
+[![Download CV](https://img.shields.io/badge/Download-CV-111?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ismailkhandev.vercel.app/assets/docs/Ismail_Khan_CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ismail--khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismail-khan-244174208)
+[![Email](https://img.shields.io/badge/Email-352ismailkhan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:352ismailkhan@gmail.com)
 
-- Collaborative development projects in .NET and Python
-- Building scalable web applications and RESTful APIs
-- Cloud-based solutions and microservices architecture
-- Integrating machine learning models into production applications
-- Open-source contributions and pair programming
-- Technical consulting and code review
-- Remote or hybrid software development roles
-## Skills:
+</div>
 
-#### Languages:
+---
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)&nbsp;
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp;
+### 🧠 About me
 
-#### Tools and Technologies
-![.net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)&nbsp;
-![restapi](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=restapi&logoColor=white)&nbsp;
-![API](https://img.shields.io/badge/API-005571?style=for-the-badge&logo=fastapi&logoColor=white)&nbsp;
-![EF Core](https://img.shields.io/badge/Entity%20Framework%20Core-5C2D91?style=for-the-badge&logo=.net&logoColor=white)&nbsp;
-![MVC](https://img.shields.io/badge/ASP.NET%20MVC-5C2D91?style=for-the-badge&logo=.net&logoColor=white)&nbsp;
-![Fast API](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)&nbsp;
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)&nbsp;
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)&nbsp;
-![bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)&nbsp;
-![jira](https://img.shields.io/badge/Agile-239120?style=for-the-badge&logo=agile&logoColor=white)&nbsp;
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
+I build **AI agents, RAG-powered LLM applications and scalable backend services** with Python, C#/.NET and SQL — and ship them from design to deployment. I lead an engineering team building **multi-agent AI products on microservices**, owning architecture, design and code reviews.
 
-#### Database
+- 🤖 **Now:** multi-agent platforms — tender analysis, an autonomous software factory, a trip planner
+- 🧪 **I care about:** evals, tracing and guardrails (LLM-as-a-Judge, LangSmith, Langfuse) so AI changes are measured before release
+- 🏗️ **Roots:** ASP.NET Core microservices, EF Core and SQL Server for a Dutch vehicle-leasing platform
+- 🎓 BS Computer Science, University of Swat — **4× University Top Achiever Award**
+- 🗣️ English · Urdu · Pashto
 
-![SQL](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
+---
 
+### 🚀 What I've been shipping
 
-<!-- ![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)&nbsp;
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)&nbsp; -->
+| Project | What it does | Stack |
+|---|---|---|
+| **[Tender Automation Platform](https://troth.trailfive.com)** | Multi-tenant platform where parallel agents analyze large tender documents, extract technical/financial/compliance requirements and score win/rejection factors for go/no-go bids | Agents · Pydantic · FastAPI |
+| **[Autonomous CRM & Software Factory](https://boldware.work)** | Agents pick up board tasks, edit code and raise PRs; an AST-based code knowledge graph feeds LLMs structured context and cuts tokens | MCP · Tool calling · Git |
+| **[Trango Trip](https://trangotrip.com)** | Multi-agent trip planner with Google Maps scraping, review sentiment analysis and personalized recommendations | LangChain · Local LLMs · Playwright · PostgreSQL |
+| **Symphon AI** | Tenant-isolated AI workspaces, RAG prompt-optimization loop, QLoRA-tuned prompt scorer and an AI + rules "Gatekeeper" for the master prompt repo | .NET Core · LangGraph · Vector DB · Ollama |
+| **[Brelli](https://brelli.nl)** | Vehicle-leasing CRM (Netherlands): APIs, SCRIVE e-signatures, DutchFinance and bank integrations, automated approvals, RBAC; later the V2 front end | ASP.NET Core · EF Core · SQL Server |
 
-#### IDEs
+#### Open source here
 
+- 🧾 **[WatsBit_POS](https://github.com/352ismail/WatsBit_POS)** — .NET point-of-sale with JWT-secured REST API, Razor Pages, stock, barcodes and receivables
+- 🏫 **[GC-Madyan-Swat-Project-](https://github.com/352ismail/GC-Madyan-Swat-Project-)** — college management system (.NET, ADO.NET, MS SQL, Crystal Reports) used in daily operations
+- 🗂️ **[HR.LeaveManagement](https://github.com/352ismail/HR.LeaveManagement)** — Clean Architecture, MediatR and CQRS in ASP.NET Core
+- 💬 **[ElysiaAI](https://github.com/352ismail/ElysiaAI)** — therapy-style chatbot in Python
+- 🌐 **[ismailkhan.dev](https://github.com/352ismail/ismailkhan.dev)** — source of my portfolio
 
-![Visual Studio 2022](https://img.shields.io/badge/Visual%20Studio%202022-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)&nbsp;
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)&nbsp;
-![Sublime Text](https://img.shields.io/badge/Sublime%20Text-FF9800?style=for-the-badge&logo=sublimetext&logoColor=white)&nbsp;
-![PyCharm](https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)&nbsp;
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)&nbsp;
-![Vim](https://img.shields.io/badge/VIM-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white)&nbsp;
+---
 
+### 🛠️ Toolbox
 
-## Connect with me:
+**Agentic AI**<br>
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-<p align = "center">
+**Generative AI, RAG & ML**<br>
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![LoRA](https://img.shields.io/badge/LoRA%20%2F%20QLoRA-555?style=flat-square)
 
+**Evals & observability**<br>
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
 
-[<img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=#4285F4" />](https://352ismail.github.io)
-[<img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />](https://x.com/IsmailK86802537)
-[<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />](https://www.linkedin.com/in/ismail-khan-244174208/)
-</p>
+**Languages & backend**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=352ismail&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Ismail khan's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=352ismail&layout=compact&theme=buefy&hide_border=true" /></a> |
-| ------------- | ------------- |
+**Data**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-<!-- 
-----
-[<img src="https://github-profile-trophy.vercel.app/?username=352ismail&row=2&column=3" />](https://github.com/ryo-ma/github-profile-trophy)
-[<img src="https://github-readme-stats.vercel.app/api?username=352ismail&theme=algolia&count_private=true&include_all_commits=true&show_icons=true" />](https://github.com/anuraghazra/github-readme-stats)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=352ismail&theme=dark)](https://github.com/DenverCoder1/github-readme-streak-stats)
-[![Durgesh's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=themlphdstudent&theme=algolia&hide=Jupyter&layout=compact&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
- -->
+**Cloud & DevOps**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![GCP](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure_AI-0078D4?style=flat-square)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-<!--
-**themlphdstudent/themlphdstudent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 📈 GitHub activity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=352ismail&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=ff3b47&icon_color=ff3b47&text_color=e8e6e1" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=352ismail&layout=compact&hide_border=true&bg_color=0a0a0c&title_color=ff3b47&text_color=e8e6e1" alt="Top languages" />
+</div>
+
+---
+
+### 📜 Courses
+
+- Hugging Face **AI Agents Course** — 2026
+- **The Art of Public Speaking** — LUMS, 2025
+- **C# .NET Core** — KPSDP, 2024
+
+<div align="center">
+
+**Open to AI & Backend Engineering roles — let's talk.** &nbsp; 📫 [352ismailkhan@gmail.com](mailto:352ismailkhan@gmail.com)
+
+</div>
